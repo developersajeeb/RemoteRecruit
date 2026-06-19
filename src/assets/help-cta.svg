@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="440" viewBox="0 0 520 440">
+  <rect width="520" height="440" rx="16" fill="#EEF1FE"/>
+  <rect x="20" y="20" width="480" height="60" rx="10" fill="#2B5FD9" opacity="0.12"/>
+  <text x="260" y="56" font-family="Poppins, sans-serif" font-size="15" font-weight="600" fill="#2B5FD9" text-anchor="middle">RemoteRecruit Dashboard</text>
+  <rect x="20" y="96" width="230" height="310" rx="12" fill="white"/>
+  <rect x="30" y="108" width="210" height="36" rx="8" fill="#E2ECFF"/>
+  <text x="135" y="131" font-family="Poppins, sans-serif" font-size="11" fill="#2B5FD9" text-anchor="middle">Active Jobs</text>
+  <rect x="30" y="154" width="210" height="52" rx="8" fill="#F8F9FF"/>
+  <rect x="30" y="216" width="210" height="52" rx="8" fill="#F8F9FF"/>
+  <rect x="30" y="278" width="210" height="52" rx="8" fill="#F8F9FF"/>
+  <rect x="30" y="340" width="210" height="52" rx="8" fill="#F8F9FF"/>
+  <rect x="264" y="96" width="236" height="148" rx="12" fill="white"/>
+  <text x="382" y="168" font-family="Poppins, sans-serif" font-size="11" fill="#6B7384" text-anchor="middle">Analytics Overview</text>
+  <rect x="264" y="258" width="236" height="148" rx="12" fill="white"/>
+  <text x="382" y="330" font-family="Poppins, sans-serif" font-size="11" fill="#6B7384" text-anchor="middle">Candidate Pipeline</text>
+</svg>

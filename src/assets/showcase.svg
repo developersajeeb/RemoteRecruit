@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="460" viewBox="0 0 540 460">
+  <rect width="540" height="460" rx="16" fill="#E2ECFF"/>
+  <rect x="20" y="20" width="500" height="80" rx="12" fill="white"/>
+  <circle cx="60" cy="60" r="28" fill="#34C3E8" opacity="0.6"/>
+  <text x="100" y="52" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#16244A">Alex Johnson</text>
+  <text x="100" y="70" font-family="Poppins, sans-serif" font-size="12" fill="#6B7384">Full Stack Developer</text>
+  <text x="420" y="55" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#2B5FD9" text-anchor="middle">102</text>
+  <text x="420" y="72" font-family="Poppins, sans-serif" font-size="10" fill="#6B7384" text-anchor="middle">Jobs Completed</text>
+  <rect x="20" y="116" width="240" height="130" rx="12" fill="white"/>
+  <text x="140" y="175" font-family="Poppins, sans-serif" font-size="13" fill="#6B7384" text-anchor="middle">▶ Video Introduction</text>
+  <rect x="274" y="116" width="246" height="130" rx="12" fill="white"/>
+  <text x="397" y="155" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#16244A" text-anchor="middle">Past Client Feedback</text>
+  <text x="397" y="175" font-family="Poppins, sans-serif" font-size="22" fill="#FFC93C" text-anchor="middle">★★★★★</text>
+  <rect x="20" y="260" width="500" height="160" rx="12" fill="white"/>
+  <text x="40" y="286" font-family="Poppins, sans-serif" font-size="11" font-weight="600" fill="#16244A">Skills</text>
+  <rect x="40" y="296" width="90" height="26" rx="13" fill="#E2ECFF"/>
+  <text x="85" y="314" font-family="Poppins, sans-serif" font-size="10" fill="#2B5FD9" text-anchor="middle">Python Dev</text>
+  <rect x="140" y="296" width="90" height="26" rx="13" fill="#E2ECFF"/>
+  <text x="185" y="314" font-family="Poppins, sans-serif" font-size="10" fill="#2B5FD9" text-anchor="middle">Javascript</text>
+  <rect x="240" y="296" width="80" height="26" rx="13" fill="#E2ECFF"/>
+  <text x="280" y="314" font-family="Poppins, sans-serif" font-size="10" fill="#2B5FD9" text-anchor="middle">Front End</text>
+  <rect x="330" y="296" width="80" height="26" rx="13" fill="#E2ECFF"/>
+  <text x="370" y="314" font-family="Poppins, sans-serif" font-size="10" fill="#2B5FD9" text-anchor="middle">Back End</text>
+  <rect x="420" y="296" width="50" height="26" rx="13" fill="#2B5FD9"/>
+  <text x="445" y="314" font-family="Poppins, sans-serif" font-size="10" fill="white" text-anchor="middle">+12</text>
+</svg>

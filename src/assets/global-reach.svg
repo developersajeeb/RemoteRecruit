@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="420" viewBox="0 0 540 420">
+  <rect width="540" height="420" rx="16" fill="#E2ECFF"/>
+  <rect x="20" y="20" width="500" height="56" rx="10" fill="#2B5FD9" opacity="0.15"/>
+  <text x="270" y="55" font-family="Poppins, sans-serif" font-size="16" font-weight="600" fill="#2B5FD9" text-anchor="middle">Let's Find Work</text>
+  <rect x="20" y="96" width="500" height="70" rx="10" fill="white"/>
+  <circle cx="56" cy="131" r="20" fill="#34C3E8" opacity="0.5"/>
+  <text x="85" y="125" font-family="Poppins, sans-serif" font-size="13" font-weight="600" fill="#16244A">Felonious Gru</text>
+  <text x="85" y="143" font-family="Poppins, sans-serif" font-size="12" fill="#6B7384">Python Developer</text>
+  <rect x="20" y="180" width="500" height="70" rx="10" fill="white"/>
+  <circle cx="56" cy="215" r="20" fill="#2B5FD9" opacity="0.4"/>
+  <text x="85" y="209" font-family="Poppins, sans-serif" font-size="13" font-weight="600" fill="#16244A">Mel Muselphiem</text>
+  <text x="85" y="227" font-family="Poppins, sans-serif" font-size="12" fill="#6B7384">Front End Wizard</text>
+  <rect x="20" y="264" width="500" height="70" rx="10" fill="white" opacity="0.7"/>
+  <rect x="20" y="348" width="500" height="52" rx="10" fill="white" opacity="0.5"/>
+  <text x="270" y="210" font-family="Poppins, sans-serif" font-size="11" fill="#6B7384" text-anchor="middle" opacity="0">[Global Reach Dashboard Mockup]</text>
+</svg>
